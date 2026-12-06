@@ -30,30 +30,6 @@
 
 <hr/>
 
-<p align="center">
-<a href="https://github.com/aarush0101">
-  <img src="https://github-profile-summary-cards-snowy.vercel.app/api/cards/profile-details?username=aarush0101&theme=radical" alt="Aarush's Github Contributions"/>
-</a>
-<a href="https://github.com/aarush0101">
-  <img src="https://github-readme-streak-stats-delta-pearl.vercel.app/?user=aarush0101&theme=radical&border=7F3FBF" alt="Aarush's GitHub streak"/>
-</a>
-</p>
-
-<hr/>
-
-### Some Statistics
-
-<p align="center" style="display: flex; flex-wrap: wrap; justify-content: center; margin: 0; padding: 0;">
-  <a href="https://github.com/aarush0101" style="margin: 0;">
-    <img height="200" src="https://github-readme-stats-dusky-eight-32.vercel.app/api?username=aarush0101&theme=radical" alt="Aarush's GitHub Stats" style="margin: 0; padding: 0;"/>
-  </a>
-  <a href="https://github.com/aarush0101" style="margin: 0;">
-    <img height="200" src="https://github-readme-stats-dusky-eight-32.vercel.app/api/top-langs?username=aarush0101&layout=compact&langs_count=8&card_width=320&theme=radical" alt="Aarush's GitHub Most Used Languages" style="margin: 0; padding: 0;"/>
-  </a>
-</p>
-
-<hr/>
-
 ### Languages I Use
 
 <div style="justify-content: space-between; gap: 10px">
