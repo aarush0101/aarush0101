@@ -64,7 +64,8 @@
   </a>
 </p>
 
-> [!NOTE] I couldn't find any more "profile enhancers" that had reliable uptime
+> [!NOTE]
+> I couldn't find any more "profile enhancers" that had reliable uptime
 > and didn't crash consistently. So that is it.
 
 <hr/>
@@ -173,8 +174,7 @@ personal email, provided below:
     <img src="https://img.shields.io/badge/Email-aarush01111@gmail.com-red?logo=gmail" alt="Personal Contact">
 </a>
 
-My public GPG key fingerprint is `D73D44F952BEC22FB2A8C5DE94A62C9AA8900AF0`,
-found on:
+My public GPG key fingerprint is `D73D44F952BEC22FB2A8C5DE94A62C9AA8900AF0` found on:
 
 <a target="_blank" href="https://keys.openpgp.org/search?q=D73D44F952BEC22FB2A8C5DE94A62C9AA8900AF0">keys.openpgp.org</a>
 
