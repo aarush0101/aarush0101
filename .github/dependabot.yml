@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    # Dependabot does not have separate minor/major "channels" (that is a
+    # Renovate concept); a single npm channel covers both minor and major
+    # semver bumps. Pinning the directory to the repo root tracks package.json.
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 15

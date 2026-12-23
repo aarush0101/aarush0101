@@ -1,0 +1,13 @@
+{
+	"name": "aarush0101",
+	"private": true,
+	"version": "1.0.0",
+	"description": "Personal site / profile repository",
+	"scripts": {
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"devDependencies": {
+		"prettier": "3.1.0"
+	}
+}
